@@ -151,6 +151,7 @@ Skills are not MCP servers and not tools. MCP defines how an agent connects to e
 - [Webapp Testing](./webapp-testing/) - Tests local web applications using Playwright for verifying frontend functionality, debugging UI behavior, and capturing screenshots.
 
 ### Data & Analysis
+- [cue-awesome](https://github.com/huhoo/cue-awesome) - Chinese-first research skills: A-share disclosure analysis, annual reports, company profiles, contract clauses, long-document translation. Every figure carries a verbatim source anchor; machine-checked gates refuse drafts without one; data legs run on one unified Cue API key
 
 - [CSV Data Summarizer](https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill) - Automatically analyzes CSV files and generates comprehensive insights with visualizations without requiring user prompts. *By [@coffeefuelbump](https://github.com/coffeefuelbump)*
 - [deep-research](https://github.com/sanjay3290/ai-skills/tree/main/skills/deep-research) - Execute autonomous multi-step research using Gemini Deep Research Agent for market analysis, competitive landscaping, and literature reviews. *By [@sanjay3290](https://github.com/sanjay3290)*
